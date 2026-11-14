@@ -21,17 +21,25 @@ Kita akan menggunakan tool :
 
 Disini saya akan menggunakan tool hashcat untuk menemukan angka atau number hash yang akan kita gunakan untuk ngecrack. Perlu diperhatikan untuk membuka file .txt disana kita mendapatkan bocoran hash yang digunakan yaitu sha256 dan AES, maka yang perlu kita cari disini number hash yang mengandung sha256.
 
-Perintah : hashcat --example-hashes | grep -i -B2 -A2 VeraCrypt
+Perintah : 
+
+hashcat --example-hashes | grep -i -B2 -A2 VeraCrypt
 
 ![](image/number_hash.png)
+
+Jawaban: 13751
 
 **Apa kata sandi untuk membuka kunci wadah? (Format: Sandi)?**
 
 Setelah mendapatkan number hash selanjutnya kita akan melakukan cracking untuk mendapatkan passwordnya. Disini kita akan crack file container.vc dengan nilai hashing yang ada pada file wordlist.
 
-Perintah: hashcat -m 13751 -a 0 container.vc wordlist
+Perintah: 
+
+hashcat -m 13751 -a 0 container.vc wordlist
 
 ![](image/password.png)
+
+Jawaban: jamie
 
 **Siapa nama jenderal Moriaty yang mengirim email? (Format: Nama Depan)?**
 
@@ -58,22 +66,21 @@ Kali ini volume yang terbuka jauh lebih kecil, berisi 'POA.txt' dan 'Decode Me.j
 
 ![](image/Jendral.png)
 
-**Di manakah pertemuan itu seharusnya berlangsung? (Format: Nama Tempat, Nama Lokasi)?**
-
-Untuk bagian ini kita akan menggunakan tool Google Reverse Image, perlu diketahui disini kita gunakan file gambar uploaded_2.png karena gambar tersebut berisi sebuah tempat. Tinggal upload gambarnya pada tool tersebut maka hasilnya akan memberikan info detail terkait gambar tersebut berada.
-
-![](image/reverse-image.png)
+Jawaban: Vera
 
 **Kapan pertemuan itu seharusnya berlangsung? (Format: 1st Februari, 12:34)?**
 
 Untuk mencari waktu pertemuan kita bisa gunakan perintah find mount_point type -f yang akan menampilkan beberapa file, dan kita akan buka file yang belum  dibuka sebelumnya untuk menemukan waktu pertemuan yaitu file Decode Me.jpg yang belum kita buka sebelumnya. Kemudian buka filenya dengan xdg-open, setelah aku perhatikan penjahat menggunakan Sistem jam biner dalam menentukan waktunya. Untuk format jawaban tgl-bulan, jam, maka baris bulatan sebelah kiri dihitung tgl,bulan, jam, menit. Baca menggunakan sistem Jam Biner [Baca](https://www.wikihow.com/Read-a-Binary-Clock)
 
 Perintah: find mount_point type -f
+
 Perintah: xdg-open mount_point/Decode Me.jpg
 
 ![](image/meeting_time.png)
 
 **disclaimer** : gambar ini sudah saya edit dengan menambahkan angka supaya memudahkan.
+
+Jawaban: 5thNovember, 16:05
 
 ## Referensi
 [Challenge Link](https://blueteamlabs.online/home/challenge/veriarty-81c20f947f)
