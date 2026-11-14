@@ -1,6 +1,6 @@
 # Veriarty - Blue Team Labs Online (Write Up)
 
-Blue Team Labs Online (BTLO) adalah platform latihan keamanan defensif dari Security Blue Team. Challenge **Meta** berfokus pada analisis metadata OSINT: dari dua gambar seorang penjahat, kita diminta menggali informasi yang tidak terlihat langsung digambar.
+Blue Team Labs Online (BTLO) adalah platform latihan keamanan defensif dari Security Blue Team.
 
 ## Skenario
 
@@ -75,11 +75,6 @@ Perintah: xdg-open mount_point/Decode Me.jpg
 
 **disclaimer** : gambar ini sudah saya edit dengan menambahkan angka supaya memudahkan.
 
-
-## Kesimpulan
-
-Hal yang bisa kita pelajari adalah dari dua gambar saja metadata dan pencarian gambar sudah cukup untuk mengungkap perangkat yang dipakai, waktu pengambilan, catatan tersembunyi, dan lokasi. Satu foro yang diunggah tanpa membersihkan metadata bisa membocorkan informasi yang tidak disadari pemiliknya.
-
 ## Referensi
-[Challenge Link](https://blueteamlabs.online/home/challenge/meta-b976cec9e2)
+[Challenge Link](https://blueteamlabs.online/home/challenge/veriarty-81c20f947f)
 
