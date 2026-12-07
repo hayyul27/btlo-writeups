@@ -21,7 +21,7 @@ python3 vol.py -f ~/Download/temp_extract_dir/memory.dmp windows.cmdline
 
 Gunakan salah satunya atau keduanya, scrolling untuk menemukan file yang mencurigakan.
 
-![](images/file-suspicious)
+![](images/file-suspicious.png)
 
 ### Q2. Apa jalur yang tepat dari executable untuk proses berbahaya?
 
@@ -37,13 +37,13 @@ Isi filename dengan file mencurigakan yang ditemukan.
 
 Untuk menemukan IP yang coba di hubungkan oleh malware kita bisa gunakan windows.netscan pada memory.dmp kemudian lakukan analisis pada hasilnya.
 
-![](images/ip)
+![](images/ip.png)
 
 ### Q4. Untuk menentukan asal geografis spesifik serangan, Kota mana yang dikaitkan dengan alamat IP malware yang dikomunikasikan?
 
 Untuk menemukan asal geografis serangan, kita bisa pergi ke website ipgeolocation kemudian tempel ip yang ditemukan tadi.
 
-![](images/ipgeolocation)
+![](images/ipgeolocation.png)
 
 ### Q5. Hash berfungsi sebagai pengidentifikasi unik untuk file, membantu mendeteksi ancaman serupa di berbagai mesin. Apa hash SHA1 dari malware yang dapat dieksekusi?
 
@@ -55,26 +55,26 @@ python3 vol.py -f ~/Download/temp_extract_dir/memory.dmp -o "dump" windows.dumpf
 
 Pid bisa kita temukan dengan file mencurigakan coba perhatikan lagi gambar di Q1.
 
-![](images/dumpfile)
+![](images/dumpfile.png)
 
 Setelah berhasil, masuk ke folder dump kemudian "CTRL+F" lalu masukan nama file malwarenya untuk mengeceknya apakah sudah tersimpan atau belum. 
 
-![](images/folder-dump)
+![](images/folder-dump.png)
 
 Setelah itu masukan ke VirusTotal untuk kita analisis. Untuk menemukan SHA1 nya kita bisa ke panel Detail.
 
-![](images/sha1)
+![](images/sha1.png)
 
 
 ### Q6. Memeriksa timeline pengembangan malware dapat memberikan wawasan tentang penyebarannya. Apa cap waktu kompilasi untuk malware?
 
 Masih berada di panel Detail scroll ke bawah di bagian `histroy`.
 
-![](images/time)
+![](images/time.png)
 
 
 ### Q7. Mengidentifikasi domain yang terkait dengan malware ini sangat penting untuk memblokir komunikasi berbahaya di masa depan dan mendeteksi interaksi berkelanjutan dengan domain tersebut dalam jaringan kami. Bisakah Anda memberikan domain yang terhubung ke malware?
 
 Kita geser ke panel Relation kemudian perhatikan bagian `Contacted URLs` dan anda bisa lihat nama domainnya.
 
-![](images/domain)
+![](images/domain.png)
